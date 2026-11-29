@@ -192,11 +192,11 @@ layout: none
     <span class="flow-arrow" aria-hidden="true">→</span>
     <div class="flow-step">
       <p>数字にする読み</p>
-      <strong>ななこ</strong>
+      <strong>な・な・こ</strong>
     </div>
     <span class="flow-arrow" v-click="1" aria-hidden="true">→</span>
     <div class="flow-step chosen" v-click="1">
-      <p>選んだ候補</p>
+      <p>近い音を使う</p>
       <strong class="tabular">775</strong>
     </div>
   </div>
@@ -207,11 +207,11 @@ layout: none
 <!--
 **2:30–3:10**
 
-自分でも試せるように、Number Studioを作りました。カードに載せるのは「ナナコ」、数字にする読みは「ななこ」です。
+自分でも試せるように、Number Studioを作りました。語頭から読みが合う語呂合わせを優先し、「ごとう」なら最初に510が出ます。今回はカードに「ナナコ」を載せ、読みは「な・な・こ」と中点で区切ります。
 
-[click] 語呂合わせの候補から、ここでは775を選びます。「ごとう」なら「ご」が5。「とう」は十の読み「とお」に寄せると10。合わせて510です。
+[click] 今回は「近い音を使う」775を選びます。数字を字形に見立てる案もあり、かなコードは最後の手段です。
 
-[click] 「ななこ」も、な・な・こで7・7・5と、内訳が見えます。語呂や文字の形などで候補が出ないときは、かなコードや電話キー配列で補います。数字を選んだら、見た目を切り替えられます。
+[click] 「な」は7、「こ」は「ご」に寄せて5です。
 -->
 
 ---
@@ -242,7 +242,7 @@ layout: none
 </div>
 
 <!--
-**3:10–4:15**
+**3:10–3:45**
 
 ここからは、同じ入力で実際に保存したカードです。最初はドット表示。数字が光る表示器のように見えます。
 
@@ -250,9 +250,67 @@ layout: none
 
 [click] 活字。数字の形をそのまま大きく見せています。
 
-[click] 最後は字形です。小さな7、7、5を並べて「ナナコ」の形を描きます。アップで見ると数字で、少し離れると名前が読めます。えびさんの例で気づいた文字の形を、試作ではこうやって使いました。
+[click] 最後は、小さな7、7、5を並べて描いた「ナナコ」です。少し離れると名前が読めます。どのカードも由来を添えてPNGで保存できます。
+-->
 
-カードには数字の由来も添えられます。PNGで渡すと、後から見た人にも「どこから来た番号か」が残ります。
+---
+layout: none
+---
+
+<div class="frame dark">
+  <h2>数字の字形に、点と輪を足す。</h2>
+  <div class="kana-steps-grid">
+    <section aria-labelledby="kana-marks">
+      <h3 id="kana-marks">濁音と半濁音</h3>
+      <div class="kana-tiles">
+        <figure>
+          <img src="/kana-ha.png" alt="数字の線で描いた、はとハ">
+          <figcaption>は・ハ<span>元の字形</span></figcaption>
+        </figure>
+        <figure v-click="1">
+          <img src="/kana-ba.png" alt="元の字形の右上に二点を足した、ばとバ">
+          <figcaption>ば・バ<span>点を2つ</span></figcaption>
+        </figure>
+        <figure v-click="2">
+          <img src="/kana-pa.png" alt="元の字形の右上に四角い輪を足した、ぱとパ">
+          <figcaption>ぱ・パ<span>0の輪</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section aria-labelledby="kana-sokuon">
+      <h3 id="kana-sokuon">促音</h3>
+      <div class="kana-tiles">
+        <figure>
+          <img src="/kana-tsu.png" alt="数字の線で描いた、つとツ">
+          <figcaption>つ・ツ<span>元の字形</span></figcaption>
+        </figure>
+        <figure v-click="3">
+          <img src="/kana-small-tsu.png" alt="元の字形を縮めて下を揃えた「っ」と「ッ」">
+          <figcaption>っ・ッ<span>72%・下揃え</span></figcaption>
+        </figure>
+      </div>
+    </section>
+  </div>
+  <p class="caption muted">Number Studioの太字から抜粋 · 上段はひらがな、下段はカタカナ · 右に9.41°</p>
+</div>
+
+<!--
+**3:45–4:15**
+
+えびさんの作例で見た濁点をヒントに、太字の字形案では、文字の形を数字や横線のパーツで作ります。
+
+[click] 「は」「ハ」の右上に点を二つ置くと「ば」「バ」。土台の字形はそれぞれ用意して、濁点を載せる処理は共通にしました。
+
+[click] 点を0に見立てた四角い輪に替えると「ぱ」「パ」。
+
+[click] 小さい「っ」「ッ」は、字形の枠の下端を基準に、元の形を72%に縮めます。プレビューでも保存したPNGでも、同じ形が出ます。
+
+補足（質疑用）
+
+- 破裂音を含むか行・た行の基本字形と濁音・半濁音に対応しました。「っ」「ッ」は促音です。
+- 半角の「ﾊﾟｯ」は「パッ」に、別々に入力された「か」と濁点は「が」に正規化してから候補を探します。
+- 「は」は単独だと語呂の8が出るため、スライドでは「はつ」の字形案から、最初の字形を抜き出しました。
+- [ひらがなの濁点・半濁点などの対応表](https://numbers-name-studio.pages.dev/hiragana-sounds-sheet.png) · [カタカナの対応表](https://numbers-name-studio.pages.dev/katakana-sheet.png)
 -->
 
 ---

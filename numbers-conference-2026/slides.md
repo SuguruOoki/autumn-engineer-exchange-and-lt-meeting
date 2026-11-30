@@ -1,6 +1,6 @@
 ---
 theme: default
-title: 数字を、名札にするまで。
+title: 竹プロさんの思考をトレースしたNumbersシステムを作りたい
 info: ナンバーズカンファレンス2026 · すー
 lang: ja
 layout: none
@@ -16,14 +16,14 @@ transition: none
 <div class="frame dark cover">
   <div class="eyebrow">ナンバーズカンファレンス2026</div>
   <div class="cover-numbers" aria-hidden="true">941</div>
-  <h1>数字を、<br>名札にするまで。</h1>
+  <h1 aria-label="竹プロさんの思考をトレースしたNumbersシステムを作りたい">竹プロさんの思考をトレースした<br>Numbersシステムを作りたい</h1>
   <p class="byline">すー</p>
 </div>
 
 <!--
-**0:00–0:20**
+**0:00–0:15**
 
-この「941」、最初に何に見えますか。IDか、部屋番号か。ナンバーズにいると「あの人だ」と思うかもしれません。今日は竹プロさんが描いた941から、数字が自己紹介になるまでの話をします。
+941を見て、何を思い浮かべますか。竹プロさんはこの数字で何着もTシャツを作りました。その作例を手がかりに、名前から数字のデザインを作る仕組みを考えました。
 -->
 
 ---
@@ -48,11 +48,11 @@ clicks: 1
 </div>
 
 <!--
-**0:20–0:55**
+**0:15–0:50**
 
-竹プロさんが制作記に書いていたのは、ポッドキャストのコミュニティで櫛井さんの「941」をよく見かけていたことです。夢で見たTシャツの案を、起きてすぐ描き留めたそうです。
+941は櫛井さんの数字です。竹プロさんは、ポッドキャストのコミュニティでこの数字をよく見かけ、夢で見たTシャツの案を起きてすぐ描き留めたそうです。
 
-[click] 最初の一着は、針が9時41分を指す時計。間に点をふたつ入れると、僕にも時計が思い浮かびました。知っている人には櫛井さんの数字として見える。ひとつの図案に、そういう二通りの見え方があるのが面白いです。
+[click] 最初の一着は、針が9時41分を指す時計でした。見慣れた数字を時刻として読み直すと、時計というモチーフが見えてきます。櫛井さんを知っている人には、その人の数字にも見えます。
 -->
 
 ---
@@ -81,20 +81,20 @@ layout: none
       <figcaption>マッチ棒</figcaption>
     </figure>
   </div>
-  <p class="takeaway" v-click="3">その数字が自然に現れる場所を探す。</p>
+  <p class="takeaway" v-click="3">数字が自然に現れる場所を探す。</p>
   <p class="caption muted">竹プロさんの作例から3つ · 図は発表用に作成</p>
 </div>
 
 <!--
-**0:55–1:30**
+**0:50–1:15**
 
-竹プロさんは941で最初に7つの図案を作っています。これは、そのうち3つのモチーフを僕が描き直したものです。ここは、計算機の液晶。
+941の初期の図案は7つです。これは、そのうちの一つ、計算機の液晶です。
 
-[click] 今度はパタパタ時計。
+[click] パタパタ時計。
 
-[click] マッチ棒を並べても、941です。
+[click] マッチ棒の線でも、941を組めます。
 
-[click] 僕は作例を見て、「その数字が自然に現れる場所を探す」と考えました。液晶は数字を表示するもの。マッチ棒は数字の線にもなります。
+[click] 作例を見て、数字が自然に現れる場所を探すと、同じ数字でもいくつも図案が作れそうだと考えました。
 -->
 
 ---
@@ -113,15 +113,15 @@ clicks: 1
       <div class="tilt-lines" aria-hidden="true"><span></span><span></span></div>
     </div>
   </div>
-  <p class="caption muted">竹プロさんの2024年のワンポイントTより · 発表用の模式図</p>
+  <p class="caption muted">竹プロさんの941 Tシャツより · 発表用の模式図</p>
 </div>
 
 <!--
-**1:30–1:50**
+**1:15–1:35**
 
-2024年のワンポイントTでは、数字の形にも仕掛けがあります。
+櫛井さんは、竹プロさんが作った941 Tシャツに、数字を傾ける仕掛けがあったと話しています。
 
-[click] 字の上端を右に9.41度傾けています。上下のラインは水平です。941をそのまま読めるし、角度にも同じ数字が入っています。表紙の941にも、この角度を使いました。
+[click] その角度が9.41度です。試作では、上下を水平に保って字の上端を右に傾け、この角度を初期値にしました。
 -->
 
 ---
@@ -129,7 +129,7 @@ layout: none
 ---
 
 <div class="frame dark cases">
-  <h2>数字は、どこから来る？</h2>
+  <h2>名前から、数字の手がかりを探す。</h2>
   <div class="case-grid">
     <div class="case">
       <p class="case-label">えびさんの字形</p>
@@ -160,21 +160,21 @@ layout: none
     </div>
   </div>
   <p class="own-number" v-click="4">すー → 四暗刻（スーアンコー）の「四」 → <strong class="tabular">4</strong></p>
-  <p class="caption muted"><strong>ソラ → <span class="tabular">7-7</span></strong> · 7の上部に違う形のすき間（竹プロさんの作例）　ナンバーズのDiscordより</p>
+  <p class="caption muted">ソラの字形 <strong class="tabular">7-7</strong> · 竹プロさんは「巧」の形から <strong class="tabular">25</strong> · ナンバーズのDiscordより</p>
 </div>
 
 <!--
-**1:50–2:30**
+**1:35–2:20**
 
-ソラさんは自己紹介に「7-7」と書いています。竹プロさんの作例をよく見ると、左の7は上の線の途中に、右の7は上の線の下にすき間があります。「ソ」と「ラ」に見えてきます。
+名前から数字を考える入口も、Discordで探しました。竹プロさんは「巧」の形から25。ソラさんの7-7は、二つの7の切り欠きを変えると「ソ」と「ラ」に見えます。
 
-[click] えびさんのTシャツの模式図です。数字と横線を傾けると、濁点までついた「えび」に見えてきます。
+[click] えびさんは、数字と横線で濁点まで作っています。
 
-[click] wabiさんの00は、「俺の勉強会」の「おれ」から。
+[click] wabiさんの00は、活動名の「俺の勉強会」から。
 
-[click] 「しょうご」は、同じ音の「正午」を時刻で書いて12:00。
+[click] しょうごさんは、同じ音の「正午」から12時。
 
-[click] 僕の「すー」は、中国語での「四」の読みも手がかりにして、麻雀の四暗刻の「スー」から4にしました。
+[click] 僕の「すー」は、麻雀で使う中国語由来の読みから4にしました。音と形をそれぞれ手がかりにすると、名前からもいくつか候補が出せそうです。
 -->
 
 ---
@@ -183,74 +183,37 @@ layout: none
 
 <div class="frame paper input-flow">
   <p class="eyebrow">Number Studio</p>
-  <h2>名前から、数字の候補を出す。</h2>
-  <div class="flow">
-    <div class="flow-step">
-      <p>カードに載せる名前</p>
-      <strong>ナナコ</strong>
+  <h2>「マサ」から、3通りの候補を出す。</h2>
+  <div class="candidate-examples">
+    <div class="candidate-example" v-click="1">
+      <h3>語呂合わせ</h3>
+      <strong class="tabular">03</strong>
+      <p>ま → 0 ／ さ → 3</p>
     </div>
-    <span class="flow-arrow" aria-hidden="true">→</span>
-    <div class="flow-step">
-      <p>数字にする読み</p>
-      <strong>な・な・こ</strong>
+    <div class="candidate-example" v-click="2">
+      <h3>字形</h3>
+      <strong class="tabular">7/-11</strong>
+      <p>マ → 7/ ／ サ → -11</p>
     </div>
-    <span class="flow-arrow" v-click="1" aria-hidden="true">→</span>
-    <div class="flow-step chosen" v-click="1">
-      <p>近い音を使う</p>
-      <strong class="tabular">775</strong>
+    <div class="candidate-example" v-click="3">
+      <h3>語呂＋字形</h3>
+      <strong class="tabular">7/3</strong>
+      <p>マ → 7/ ／ さ → 3</p>
     </div>
   </div>
-  <p class="breakdown" v-click="2">な <b>→ 7</b><span>／</span>な <b>→ 7</b><span>／</span>こ <b>→ 5</b></p>
-  <p class="caption muted">架空の例 · 勉強会やチームの名前も読み欄に入力できる</p>
+  <p class="caption muted">Number Studioで「マサ」を入力したときの候補</p>
 </div>
 
 <!--
-**2:30–3:10**
+**2:20–3:10**
 
-自分でも試せるように、Number Studioを作りました。語頭から読みが合う語呂合わせを優先し、「ごとう」なら最初に510が出ます。今回はカードに「ナナコ」を載せ、読みは「な・な・こ」と中点で区切ります。
+そこでNumber Studioでは、名前を読みと字形の両方から見ます。「マサ」を入れると、同じ入力から3通りの案が出ます。
 
-[click] 今回は「近い音を使う」775を選びます。数字を字形に見立てる案もあり、かなコードは最後の手段です。
+[click] 語呂合わせ。「ま」は丸の0、「さ」は三の3で03。
 
-[click] 「な」は7、「こ」は「ご」に寄せて5です。
--->
+[click] 字形。「マ」は7と斜線、「サ」は横線と二本の1で組んで7/-11。
 
----
-layout: none
----
-
-<div class="frame dark outputs">
-  <h2><span class="tabular">775</span> を、名札にする。</h2>
-  <div class="output-grid">
-    <figure>
-      <img src="/card-dot.png" width="1200" height="750" alt="ドット表示の775。ナナコのカード">
-      <figcaption>ドット表示</figcaption>
-    </figure>
-    <figure v-click="1" class="flipping">
-      <img src="/card-flip.png" width="1200" height="750" alt="フリップ時計風の775。ナナコのカード">
-      <figcaption>フリップ時計</figcaption>
-    </figure>
-    <figure v-click="2">
-      <img src="/card-type.png" width="1200" height="750" alt="太い活字の775。ナナコのカード">
-      <figcaption>活字</figcaption>
-    </figure>
-    <figure v-click="3" class="shape-output">
-      <img src="/card-shape.png" width="1200" height="750" alt="775を繰り返して、ナナコの文字を描いたカード">
-      <figcaption>数字で描く字形</figcaption>
-    </figure>
-  </div>
-  <p class="caption muted">Number Studioの実出力 · 由来を添えてPNGで保存</p>
-</div>
-
-<!--
-**3:10–3:45**
-
-ここからは、同じ入力で実際に保存したカードです。最初はドット表示。数字が光る表示器のように見えます。
-
-[click] フリップ時計。板の継ぎ目を入れるだけで、次にパタッと数字が変わりそうです。
-
-[click] 活字。数字の形をそのまま大きく見せています。
-
-[click] 最後は、小さな7、7、5を並べて描いた「ナナコ」です。少し離れると名前が読めます。どのカードも由来を添えてPNGで保存できます。
+[click] 組み合わせると、マだけ字形にして、さは3と読む7/3が出ます。「ごとう」のように読みが合えば510が先に出ます。一つの候補で使う語呂は一言語に揃え、かなコードは最後に出します。
 -->
 
 ---
@@ -295,15 +258,15 @@ layout: none
 </div>
 
 <!--
-**3:45–4:15**
+**3:10–3:45**
 
-えびさんの作例で見た濁点をヒントに、太字の字形案では、文字の形を数字や横線のパーツで作ります。
+数字のパーツで名前の形を作ると、えびさんのように濁点も必要です。ひらがなとカタカナの両方で扱えるように、印を重ねる処理を共通にしました。
 
-[click] 「は」「ハ」の右上に点を二つ置くと「ば」「バ」。土台の字形はそれぞれ用意して、濁点を載せる処理は共通にしました。
+[click] 「は」「ハ」の右上に点を二つ置くと「ば」「バ」。
 
-[click] 点を0に見立てた四角い輪に替えると「ぱ」「パ」。
+[click] 0に見立てた四角い輪を足すと「ぱ」「パ」。
 
-[click] 小さい「っ」「ッ」は、字形の枠の下端を基準に、元の形を72%に縮めます。プレビューでも保存したPNGでも、同じ形が出ます。
+[click] 小さい「っ」「ッ」は元の形を72%に縮め、下を揃えました。これで名前の字形を作る部品が揃ってきました。
 
 補足（質疑用）
 
@@ -317,10 +280,49 @@ layout: none
 layout: none
 ---
 
+<div class="frame dark outputs">
+  <h2><span class="tabular">7/3</span> を、4通りに描く。</h2>
+  <div class="output-grid">
+    <figure>
+      <img src="/card-dot.png" width="1200" height="750" alt="ドット表示の7/3。マサのカード">
+      <figcaption>ドット表示</figcaption>
+    </figure>
+    <figure v-click="1" class="flipping">
+      <img src="/card-flip.png" width="1200" height="750" alt="フリップ時計風の7/3。マサのカード">
+      <figcaption>フリップ時計</figcaption>
+    </figure>
+    <figure v-click="2">
+      <img src="/card-type.png" width="1200" height="750" alt="マを字形で、サを数字の3で描いた太字のカード">
+      <figcaption>太字</figcaption>
+    </figure>
+    <figure v-click="3" class="shape-output">
+      <img src="/card-shape.png" width="1200" height="750" alt="7/3を繰り返し並べて、マサの形を描いたカード">
+      <figcaption>名前の字形</figcaption>
+    </figure>
+  </div>
+  <p class="caption muted">Number Studioの実出力 · 由来を添えてPNGで保存</p>
+</div>
+
+<!--
+**3:45–4:20**
+
+マサの候補から7/3を選びました。941の図案を見たときと同じように、数字を固定して見せ方を変えます。まずはドット表示。
+
+[click] 板の継ぎ目が見えるフリップ時計。
+
+[click] 太字では、マの字形と、さを表す3が並びます。傾きは試作の初期値で、右に9.41度です。
+
+[click] 「名前の字形」では、小さな7/3を並べて「マサ」を描きます。4つとも試作から保存したPNGです。
+-->
+
+---
+layout: none
+---
+
 <div class="frame paper closing">
   <div>
-    <h2>その数字、<br>どんな話から<br>生まれますか？</h2>
-    <p>数字から、名前や活動の話が始まる。</p>
+    <h2>あなたの数字は、<br>何から作りますか？</h2>
+    <p>最初は941。「試す」には竹プロさんの25。</p>
   </div>
   <a class="demo-link" href="https://numbers-name-studio.pages.dev/" target="_blank" rel="noreferrer">
     <img src="/number-studio-qr.png" width="222" height="222" alt="Number Studioを開くQRコード">
@@ -330,11 +332,11 @@ layout: none
 </div>
 
 <!--
-**4:15–4:45**
+**4:20–4:45**
 
-数字を見て「それ、何の数字ですか？」と聞くと、名前の読み方や、その人がやっている活動の話が始まります。僕はそこが、ナンバーズの数字の面白さだと思っています。
+開くと、最初に見た941が出ます。「試す」には竹プロさんの25も入れました。活動の思い出や日付が数字の由来なら、直接入力してその話もカードに載せられます。
 
-もし自分で番号をつけるなら、どんな話から始めますか。よければ、休憩中にみなさんの数字の由来も教えてください。
+よければ自分の名前でも試して、どんな由来の数字になったか教えてください。
 -->
 
 ---
@@ -354,7 +356,7 @@ layout: none
         <dt>同じ音や言葉の意味から連想する</dt>
         <dd>しょうご → 正午 → 12:00 · ソラ → 空 → 0（別案）</dd>
         <dt>文字を数字や記号に見立てる</dt>
-        <dd>Mを90°回して3 · S → 5 · 巧 → 25</dd>
+        <dd>Mを90°回して3 · S → 5 · 竹プロさんの「巧」→ 25</dd>
         <dd>ソラ → 7-7 · 7の上部に違う形のすき間</dd>
         <dt>日付や活動を手がかりにする</dt>
         <dd>月＋日 · おれ → 00 · 吉祥寺.pmで一句 → 575</dd>
@@ -364,7 +366,8 @@ layout: none
       <h3>出典と試作</h3>
       <ul>
         <li><a href="https://note.com/takeuchitakumi/n/neeb5f7122069" target="_blank" rel="noreferrer">竹プロ「941Tシャツ、はじまりの話」↗</a></li>
-        <li><a href="https://blog.kushii.net/archives/2025/12/10/000000" target="_blank" rel="noreferrer">941::blogの番号紹介 ↗</a></li>
+        <li><a href="https://listen.style/p/tsunagimefm/hssw08qm#t2569.48" target="_blank" rel="noreferrer">櫛井さんが語る941 Tシャツの傾き ↗</a></li>
+        <li><a href="https://blog.kushii.net/archives/2025/12/10/000000" target="_blank" rel="noreferrer">941::blogのナンバーズ作例 ↗</a></li>
         <li><strong>ナンバーズのDiscord</strong><span>自己紹介・作例、241さんのアイデア<br>ソラさんの自己紹介での表記は 7-7</span></li>
         <li><a href="https://suzuri.jp/takepro/sections/59465" target="_blank" rel="noreferrer">竹プロ「ソラ」の字形 ↗</a></li>
         <li><a href="https://speakerdeck.com/wabi_1318/an-nomian-qiang-hui-gahazimaruyo" target="_blank" rel="noreferrer">wabi「俺の勉強会」がはじまるよ！↗</a></li>
@@ -376,7 +379,7 @@ layout: none
 </div>
 
 <!--
-発表は前のスライドで終了。参考資料は質疑や後から見返すときに使う。時計・液晶・パタパタ時計・マッチ棒・傾きの図は制作記に掲載されたモチーフをもとに、この発表用に描いた。
+発表は前のスライドで終了。参考資料は質疑や後から見返すときに使う。時計・液晶・パタパタ時計・マッチ棒の図は制作記のモチーフをもとに描いた。傾きの図は、櫛井さんがツナギメエフエムの42分49秒付近で紹介した9.41度をもとに描いた。
 
 ソラさんが自己紹介に書いた表記は7-7。制作の会話では「空」から0、「S0ら」から505という案も出ています。「おれ」から取った番号は00。別の図案では0と1で「俺」の字を組み、3と8で「宮」を組んだ習作もあります。
 
